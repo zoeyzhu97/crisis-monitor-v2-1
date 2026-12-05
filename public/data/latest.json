@@ -1,27 +1,27 @@
 {
-  "fetched_at": "2026-12-04T17:59:36.637320+00:00",
-  "date": "2026-12-04",
+  "fetched_at": "2026-12-05T00:59:29.973523+00:00",
+  "date": "2026-12-05",
   "values": {
     "credit_spread": 348.0,
-    "vix": 20.6,
-    "us_10y": 5.008,
-    "gbp_cny": 8.663,
-    "brent": 91.32,
-    "gold": 3787.6001,
-    "dxy": 104.907,
-    "nasdaq": 24196.1113,
+    "vix": 21.67,
+    "us_10y": 5.022,
+    "gbp_cny": 8.6355,
+    "brent": 91.44,
+    "gold": 3820.1001,
+    "dxy": 104.945,
+    "nasdaq": 24186.7793,
     "hyg": 76.35,
-    "iei": 114.385,
+    "iei": 114.36,
     "uk_10y": 5.2248
   },
   "meta": {
     "credit_spread": {
-      "source": "FRED BAMLH0A0HYM2",
+      "source": "Autario mirror / FRED BAMLH0A0HYM2",
       "as_of": "2026-12-03",
       "stale_bdays": 1,
       "max_stale_bdays_allowed": 2,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "vix": {
@@ -30,7 +30,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "us_10y": {
@@ -39,7 +39,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "gbp_cny": {
@@ -48,7 +48,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "brent": {
@@ -57,7 +57,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "gold": {
@@ -66,7 +66,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "dxy": {
@@ -75,7 +75,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "nasdaq": {
@@ -84,7 +84,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "hyg": {
@@ -93,7 +93,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "iei": {
@@ -102,7 +102,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     },
     "uk_10y": {
@@ -111,17 +111,17 @@
       "stale_bdays": 2,
       "max_stale_bdays_allowed": 2,
       "stale": false,
-      "checked_at": "2026-12-04T17:59:36.637320+00:00",
+      "checked_at": "2026-12-05T00:59:29.973523+00:00",
       "fetch_status": "checked"
     }
   },
   "derived": {
     "credit_spread_20d_change": 0.0,
     "credit_spread_20d_min": 320.0,
-    "hy_proxy_20d_pct": -0.28,
-    "hy_proxy_ratio": 0.6675,
-    "nasdaq_drawdown_pct": -12.33,
-    "nasdaq_20d_pct": -0.49,
+    "hy_proxy_20d_pct": -0.26,
+    "hy_proxy_ratio": 0.6676,
+    "nasdaq_drawdown_pct": -12.37,
+    "nasdaq_20d_pct": -0.53,
     "nasdaq_52w_high": 27599.79
   },
   "freshness": {

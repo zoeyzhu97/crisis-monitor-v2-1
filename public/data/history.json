@@ -1699,5 +1699,26 @@
   "nasdaq_drawdown_pct": -12.92,
   "nasdaq_20d_pct": -4.83,
   "nasdaq_52w_high": 27599.79
+ },
+ {
+  "date": "2026-12-09",
+  "credit_spread": 363.0,
+  "vix": 21.83,
+  "us_10y": 5.004,
+  "gbp_cny": 8.6849,
+  "brent": 88.41,
+  "gold": 3797.8999,
+  "dxy": 104.748,
+  "nasdaq": 24026.1094,
+  "hyg": 76.21,
+  "iei": 114.36,
+  "uk_10y": 5.1501,
+  "credit_spread_20d_change": 29.0,
+  "credit_spread_20d_min": 320.0,
+  "hy_proxy_20d_pct": -0.93,
+  "hy_proxy_ratio": 0.6664,
+  "nasdaq_drawdown_pct": -12.95,
+  "nasdaq_20d_pct": -4.86,
+  "nasdaq_52w_high": 27599.79
  }
 ]

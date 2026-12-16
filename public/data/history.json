@@ -1850,13 +1850,13 @@
  {
   "date": "2026-12-16",
   "credit_spread": 391.0,
-  "vix": 24.48,
-  "us_10y": 4.879,
-  "gbp_cny": 8.5565,
-  "brent": 84.15,
-  "gold": 3644.1001,
-  "dxy": 106.57,
-  "nasdaq": 23255.3184,
+  "vix": 24.47,
+  "us_10y": 4.883,
+  "gbp_cny": 8.5269,
+  "brent": 84.17,
+  "gold": 3642.8999,
+  "dxy": 106.576,
+  "nasdaq": 23243.3926,
   "hyg": 75.92,
   "iei": 115.225,
   "uk_10y": 4.9753,
@@ -1864,8 +1864,8 @@
   "credit_spread_20d_min": 343.0,
   "hy_proxy_20d_pct": -1.8,
   "hy_proxy_ratio": 0.6589,
-  "nasdaq_drawdown_pct": -15.74,
-  "nasdaq_20d_pct": -4.41,
+  "nasdaq_drawdown_pct": -15.78,
+  "nasdaq_20d_pct": -4.46,
   "nasdaq_52w_high": 27599.79
  }
 ]

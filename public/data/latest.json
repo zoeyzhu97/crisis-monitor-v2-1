@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:23:48.396366+00:00",
+  "fetched_at": "2026-12-20T22:25:02.758383+00:00",
   "date": "2026-12-20",
   "values": {
     "credit_spread": 371.0,
@@ -8,7 +8,7 @@
     "gbp_cny": 8.5368,
     "brent": 87.8,
     "gold": 3677.8999,
-    "dxy": 106.29,
+    "dxy": 106.441,
     "nasdaq": 24888.1797,
     "hyg": 76.04,
     "iei": 114.33,
@@ -21,7 +21,7 @@
       "stale_bdays": 1,
       "max_stale_bdays_allowed": 2,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "vix": {
@@ -30,7 +30,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "us_10y": {
@@ -39,7 +39,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "gbp_cny": {
@@ -48,7 +48,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "brent": {
@@ -57,7 +57,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "gold": {
@@ -66,16 +66,16 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "dxy": {
       "source": "Yahoo DX-Y.NYB",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-20",
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "nasdaq": {
@@ -84,7 +84,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "hyg": {
@@ -93,7 +93,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "iei": {
@@ -102,7 +102,7 @@
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     },
     "uk_10y": {
@@ -111,7 +111,7 @@
       "stale_bdays": 2,
       "max_stale_bdays_allowed": 2,
       "stale": false,
-      "checked_at": "2026-12-20T18:23:48.396366+00:00",
+      "checked_at": "2026-12-20T22:25:02.758383+00:00",
       "fetch_status": "checked"
     }
   },

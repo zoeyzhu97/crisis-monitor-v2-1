@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-20T22:25:02.758383+00:00",
-  "date": "2026-12-20",
+  "fetched_at": "2026-12-21T02:05:09.160296+00:00",
+  "date": "2026-12-21",
   "values": {
     "credit_spread": 371.0,
     "vix": 17.39,
     "us_10y": 4.979,
-    "gbp_cny": 8.5368,
-    "brent": 87.8,
-    "gold": 3677.8999,
-    "dxy": 106.441,
+    "gbp_cny": 8.547,
+    "brent": 88.36,
+    "gold": 3692.0,
+    "dxy": 106.239,
     "nasdaq": 24888.1797,
     "hyg": 76.04,
     "iei": 114.33,
@@ -18,100 +18,100 @@
     "credit_spread": {
       "source": "Autario mirror / FRED BAMLH0A0HYM2",
       "as_of": "2026-12-17",
-      "stale_bdays": 1,
+      "stale_bdays": 2,
       "max_stale_bdays_allowed": 2,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "vix": {
       "source": "Yahoo ^VIX",
       "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "us_10y": {
       "source": "Yahoo ^TNX",
       "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "gbp_cny": {
       "source": "Yahoo GBPCNY=X",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "stale_bdays": 0,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "brent": {
       "source": "Yahoo BZ=F",
-      "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "as_of": "2026-12-20",
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "gold": {
       "source": "Yahoo GC=F",
-      "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "as_of": "2026-12-20",
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "dxy": {
       "source": "Yahoo DX-Y.NYB",
       "as_of": "2026-12-20",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "nasdaq": {
       "source": "Yahoo ^IXIC",
       "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "hyg": {
       "source": "Yahoo HYG",
       "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "iei": {
       "source": "Yahoo IEI",
       "as_of": "2026-12-18",
-      "stale_bdays": 0,
+      "stale_bdays": 1,
       "max_stale_bdays_allowed": 3,
       "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     },
     "uk_10y": {
       "source": "BoE IUDMNPY",
       "as_of": "2026-12-16",
-      "stale_bdays": 2,
+      "stale_bdays": 3,
       "max_stale_bdays_allowed": 2,
-      "stale": false,
-      "checked_at": "2026-12-20T22:25:02.758383+00:00",
+      "stale": true,
+      "checked_at": "2026-12-21T02:05:09.160296+00:00",
       "fetch_status": "checked"
     }
   },
@@ -128,9 +128,11 @@
     "max_stale_bdays_allowed": 3,
     "daily_max_stale_bdays_allowed": 2,
     "excluded_from_score": [],
-    "delayed_indicators": [],
+    "delayed_indicators": [
+      "uk_10y"
+    ],
     "oldest_key": "uk_10y",
-    "oldest_bdays": 2,
+    "oldest_bdays": 3,
     "oldest_as_of": "2026-12-16"
   }
 }
